@@ -45,6 +45,9 @@ MySQL> INSERT INTO movies (title, genre, votes, rating, release_year) values ('1
 ```
 MATCH (m:movie{ title: '12 Angry Men'})  RETURN m
 ```
+![graph-285-001](https://user-images.githubusercontent.com/541250/78503176-4f0ee580-7765-11ea-8a8e-1e69c1294ed8.png)
+
+
 * *Look at the `movie_id`, probably `285`, but could be different, we may use it later, you can also use `SELECT LAST_INSERT_ID();` in MySQL *
 
 * Let, in MySQL, using a transaction add new actors to the movie
